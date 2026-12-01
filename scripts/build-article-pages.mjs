@@ -62,6 +62,20 @@ function page({ title, description, canonical, body, type = 'website', image = n
 const files = new Map();
 for (const entry of published) {
   const item = liveItems.get(entry.id);
+  if (item.savedArticleSource) {
+    if (item.savedArticleSource !== entry.id || !/^[a-z0-9][a-z0-9-]*$/.test(item.savedArticleSource)) {
+      throw new Error('Invalid saved article ID for ' + entry.id);
+    }
+    const path = 'articles/' + entry.id + '/index.html';
+    const savedHtml = await read(path);
+    if (!savedHtml.includes('<article') || !savedHtml.includes('<h1') ||
+        !savedHtml.includes('<link rel="canonical" href="' + articleUrl(entry.id) + '">') ||
+        /<script\b|noindex/i.test(savedHtml)) {
+      throw new Error('Invalid saved article HTML for ' + entry.id);
+    }
+    files.set(path, savedHtml);
+    continue;
+  }
   main.innerHTML = '';
   renderArticle(item);
   const article = main.innerHTML
