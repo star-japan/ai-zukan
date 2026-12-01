@@ -2700,6 +2700,30 @@
     "source": "既存管理7の下書き履歴と原画保全の留保は既往記録に保持。公開履歴を新設しない。"
   },
   "publicationAt": null
+},
+{
+  "id": "chichi-kaeru",
+  "title": "父帰る",
+  "reading": "ちちかえる",
+  "author": "菊池寛",
+  "url": "https://star-japan.github.io/ai-zukan/articles/chichi-kaeru/",
+  "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/chichi-kaeru",
+  "primaryCategory": "japanese-literature",
+  "genreLabel": "日本文学・戯曲",
+  "revision": "781e8d191875d0c83e527229dfabc9d72bc24406b7e413a115b22ed99897b7e1",
+  "firstPublishedAt": null,
+  "firstPublishedDate": null,
+  "firstPublishedPrecision": null,
+  "updatedAt": null,
+  "updateStatus": "published",
+  "changeNote": "菊池寛の戯曲を、原典に基づくあらすじと人物紹介、独自の挿絵5点で紹介。",
+  "reviewedAt": "2026-11-25T06:06:23+09:00",
+  "historicalDraftRecord": {
+    "fixedVersion": "illustrated-fixed",
+    "fixedSha256": "5c73fa124f1535431b2b7bb8681c0f4e3f959f339f3c3b05d55fa4ead09bb3ab",
+    "source": "本回作成した固定図付き文学下書きの同版引継ぎ。公開履歴・公開日時を新たに推定しない。"
+  },
+  "publicationAt": null
 }
   ]
 }
