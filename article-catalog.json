@@ -2724,6 +2724,32 @@
     "source": "本回作成した固定図付き文学下書きの同版引継ぎ。公開履歴・公開日時を新たに推定しない。"
   },
   "publicationAt": null
+},
+{
+  "id": "bremen-town-musicians",
+  "title": "ブレーメンの音楽隊",
+  "reading": "ぶれーめんのおんがくたい",
+  "author": "グリム兄弟／採集・編纂",
+  "url": "https://star-japan.github.io/ai-zukan/articles/bremen-town-musicians/",
+  "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/bremen-town-musicians",
+  "primaryCategory": "world-fairytale",
+  "genreLabel": "世界の童話 · グリム童話",
+  "revision": "41bc665117eab893c1d71bc62ac7da8ed01ff803b6e021835d79f9b4cc03516f",
+  "publicationHtmlSha256": "41bc665117eab893c1d71bc62ac7da8ed01ff803b6e021835d79f9b4cc03516f",
+  "firstPublishedAt": null,
+  "firstPublishedDate": null,
+  "firstPublishedPrecision": null,
+  "updatedAt": null,
+  "updateStatus": "published",
+  "changeNote": "グリム童話を、原典に基づくあらすじと登場人物、独自の挿絵4点で紹介。",
+  "reviewedAt": null,
+  "historicalDraftRecord": {
+    "fixedVersion": "illustrated-draft3-list-return",
+    "fixedSha256": "2dacd5ec0740483df733cd498b0884083d579888410ae82cbb4c4a37f29bd1ef",
+    "source": "既存固定図付き文学下書き第3版へ冒頭末尾の一覧復帰リンクを追加。旧本文・4図・出典は全bytes逆変換で保全。",
+    "previousFixedSha256": "226948ac8f6a10c548be905e4b66e1b434277b472d33de0ba18656c1b74a666e"
+  },
+  "publicationAt": null
 }
   ]
 }
