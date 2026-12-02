@@ -2750,6 +2750,32 @@
     "previousFixedSha256": "226948ac8f6a10c548be905e4b66e1b434277b472d33de0ba18656c1b74a666e"
   },
   "publicationAt": null
+},
+{
+  "id": "rapunzel",
+  "title": "ラプンツェル",
+  "reading": "らぷんつぇる",
+  "author": "グリム兄弟／採集・編纂",
+  "url": "https://star-japan.github.io/ai-zukan/articles/rapunzel/",
+  "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/rapunzel",
+  "primaryCategory": "world-fairytale",
+  "genreLabel": "世界の童話 · グリム童話",
+  "revision": "86f2f06659d598f6bb780195556e40aab52c233ff254808c394e6b4a1bb85311",
+  "publicationHtmlSha256": "86f2f06659d598f6bb780195556e40aab52c233ff254808c394e6b4a1bb85311",
+  "firstPublishedAt": null,
+  "firstPublishedDate": null,
+  "firstPublishedPrecision": null,
+  "updatedAt": null,
+  "updateStatus": "published",
+  "changeNote": "グリム童話を、1857年版の書誌と独自の挿絵4点で紹介。",
+  "reviewedAt": null,
+  "historicalDraftRecord": {
+    "fixedVersion": "illustrated-draft3-list-return",
+    "fixedSha256": "1988c434a10d94155fd0932b8272d5930f6515a47c9154d6ed863044eb3d06a8",
+    "source": "既存固定図付き文学下書き第3版へ冒頭末尾の一覧復帰リンクを追加。旧本文・4図・出典は全bytes逆変換で保全。",
+    "previousFixedSha256": "16b16ee3f5aa07aacefdc39871d208822a88f94939444c100cd732b24e5bb70c"
+  },
+  "publicationAt": null
 }
   ]
 }
