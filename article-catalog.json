@@ -2776,6 +2776,35 @@
     "previousFixedSha256": "16b16ee3f5aa07aacefdc39871d208822a88f94939444c100cd732b24e5bb70c"
   },
   "publicationAt": null
+},
+{
+  "id": "winnie-the-pooh-1926",
+  "title": "クマのプーさん",
+  "reading": "くまのぷーさん",
+  "author": "A・A・ミルン",
+  "url": "https://star-japan.github.io/ai-zukan/articles/winnie-the-pooh-1926/",
+  "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/winnie-the-pooh-1926",
+  "primaryCategory": "world-fantasy",
+  "genreLabel": "海外文学・童話",
+  "revision": "eca3a8dd503be161f4e673c168f630589b8d3c2dc076527c3bc054b81077f0b2",
+  "firstPublishedAt": null,
+  "firstPublishedDate": null,
+  "firstPublishedPrecision": null,
+  "updatedAt": null,
+  "updateStatus": "published",
+  "changeNote": "1926年の第一作品集を扱う本文、独自挿絵7点、出典と採用電子版の説明を掲載。",
+  "reviewedAt": null,
+  "historicalDraftRecord": {
+    "createdAtJST": "2026-11-06T05:38:31+09:00",
+    "checkedDate": "2026-11-07",
+    "status": "unpublished_draft",
+    "source": "同一固定確認HTMLの既往下書き作成履歴。公開日時ではない。",
+    "previousRevision": "af2ed9078316d4283c33370f8ee94cb7b8b808d9f25c634c19af62781cd307ef",
+    "previousReviewedAt": "2026-11-24T22:58:46+09:00",
+    "readerSourceRevision": "a1895cfb23a6c32cbf2cb8fed00469d891e98a559290bc5f158333da9a86c5d0"
+  },
+  "publicationAt": null,
+  "publicationHtmlSha256": "eca3a8dd503be161f4e673c168f630589b8d3c2dc076527c3bc054b81077f0b2"
 }
   ]
 }
