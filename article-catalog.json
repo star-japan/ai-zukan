@@ -2844,13 +2844,13 @@
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・短編小説",
       "revision": "07ca88ca6a20627cd33db7f5df3a1108cb85644d0f19c0456f4ba16eeed9209c",
-      "firstPublishedAt": null,
-      "firstPublishedDate": null,
-      "firstPublishedPrecision": null,
-      "updatedAt": null,
+      "firstPublishedAt": "2026-12-03T21:38:53+09:00",
+      "firstPublishedDate": "2026-12-03",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-03T21:38:53+09:00",
       "updateStatus": "published",
       "changeNote": "菊池寛の短編を、青空文庫の本文に基づく解説と、登場人物6枚・場面4枚の挿絵で紹介。",
-      "publicationAt": null,
+      "publicationAt": "2026-12-03T21:38:53+09:00",
       "publicationHtmlSha256": "07ca88ca6a20627cd33db7f5df3a1108cb85644d0f19c0456f4ba16eeed9209c"
     }
   ]
