@@ -2717,17 +2717,17 @@
       "primaryCategory": "world-fantasy",
       "genreLabel": "海外文学・童話",
       "revision": "9d6185e26aa9daf16570c0b7d6f16adcb6f02b07dd81a8185fd904c7f20e26b3",
-      "firstPublishedAt": null,
-      "firstPublishedDate": null,
-      "firstPublishedPrecision": null,
-      "updatedAt": null,
+      "firstPublishedAt": "2026-12-01T15:52:40+09:00",
+      "firstPublishedDate": "2026-12-01",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-01T15:52:40+09:00",
       "updateStatus": "published",
       "changeNote": "本文・既存挿絵8点を保持し既公開記事の掲載体裁に合わせた初公開版。",
       "reviewedAt": "2026-12-01T15:49:01+09:00",
       "historicalDraftRecord": {
         "source": "既存管理7の下書き履歴と原画保全の留保は既往記録に保持。公開履歴を新設しない。"
       },
-      "publicationAt": null
+      "publicationAt": "2026-12-01T15:52:40+09:00"
     },
     {
       "id": "chichi-kaeru",
@@ -2739,10 +2739,10 @@
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・戯曲",
       "revision": "781e8d191875d0c83e527229dfabc9d72bc24406b7e413a115b22ed99897b7e1",
-      "firstPublishedAt": null,
-      "firstPublishedDate": null,
-      "firstPublishedPrecision": null,
-      "updatedAt": null,
+      "firstPublishedAt": "2026-12-01T18:10:48+09:00",
+      "firstPublishedDate": "2026-12-01",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-01T18:10:48+09:00",
       "updateStatus": "published",
       "changeNote": "菊池寛の戯曲を、原典に基づくあらすじと人物紹介、独自の挿絵5点で紹介。",
       "reviewedAt": "2026-11-25T06:06:23+09:00",
@@ -2751,7 +2751,7 @@
         "fixedSha256": "5c73fa124f1535431b2b7bb8681c0f4e3f959f339f3c3b05d55fa4ead09bb3ab",
         "source": "本回作成した固定図付き文学下書きの同版引継ぎ。公開履歴・公開日時を新たに推定しない。"
       },
-      "publicationAt": null
+      "publicationAt": "2026-12-01T18:10:48+09:00"
     },
     {
       "id": "bremen-town-musicians",
@@ -2764,10 +2764,10 @@
       "genreLabel": "世界の童話 · グリム童話",
       "revision": "78b36ff59d7f68175848c2a3c3b6811a2ebf1223c62c1f532ff987e38e73a4cd",
       "publicationHtmlSha256": "78b36ff59d7f68175848c2a3c3b6811a2ebf1223c62c1f532ff987e38e73a4cd",
-      "firstPublishedAt": null,
-      "firstPublishedDate": null,
-      "firstPublishedPrecision": null,
-      "updatedAt": null,
+      "firstPublishedAt": "2026-12-02T11:20:53+09:00",
+      "firstPublishedDate": "2026-12-02",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-02T11:35:42+09:00",
       "updateStatus": "published",
       "changeNote": "グリム童話を、原典に基づくあらすじと登場人物、独自の挿絵4点で紹介。",
       "reviewedAt": null,
@@ -2777,7 +2777,7 @@
         "source": "既存固定図付き文学下書き第3版へ冒頭末尾の一覧復帰リンクを追加。旧本文・4図・出典は全bytes逆変換で保全。",
         "previousFixedSha256": "226948ac8f6a10c548be905e4b66e1b434277b472d33de0ba18656c1b74a666e"
       },
-      "publicationAt": null
+      "publicationAt": "2026-12-02T11:20:53+09:00"
     },
     {
       "id": "rapunzel",
@@ -2790,10 +2790,10 @@
       "genreLabel": "世界の童話 · グリム童話",
       "revision": "991efbe9751be8bbf9bfcc62ab54ef82a69ea11545f7b2277d1cfe46f980e75b",
       "publicationHtmlSha256": "991efbe9751be8bbf9bfcc62ab54ef82a69ea11545f7b2277d1cfe46f980e75b",
-      "firstPublishedAt": null,
-      "firstPublishedDate": null,
-      "firstPublishedPrecision": null,
-      "updatedAt": null,
+      "firstPublishedAt": "2026-12-02T11:22:11+09:00",
+      "firstPublishedDate": "2026-12-02",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-02T11:35:42+09:00",
       "updateStatus": "published",
       "changeNote": "グリム童話を、1857年版の書誌と独自の挿絵4点で紹介。",
       "reviewedAt": null,
@@ -2803,7 +2803,7 @@
         "source": "既存固定図付き文学下書き第3版へ冒頭末尾の一覧復帰リンクを追加。旧本文・4図・出典は全bytes逆変換で保全。",
         "previousFixedSha256": "16b16ee3f5aa07aacefdc39871d208822a88f94939444c100cd732b24e5bb70c"
       },
-      "publicationAt": null
+      "publicationAt": "2026-12-02T11:22:11+09:00"
     },
     {
       "id": "winnie-the-pooh-1926",
@@ -2815,10 +2815,10 @@
       "primaryCategory": "world-fantasy",
       "genreLabel": "海外文学・童話",
       "revision": "eca3a8dd503be161f4e673c168f630589b8d3c2dc076527c3bc054b81077f0b2",
-      "firstPublishedAt": null,
-      "firstPublishedDate": null,
-      "firstPublishedPrecision": null,
-      "updatedAt": null,
+      "firstPublishedAt": "2026-12-02T11:52:56+09:00",
+      "firstPublishedDate": "2026-12-02",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-02T11:52:56+09:00",
       "updateStatus": "published",
       "changeNote": "1926年の第一作品集を扱う本文、独自挿絵7点、出典と採用電子版の説明を掲載。",
       "reviewedAt": null,
@@ -2831,7 +2831,7 @@
         "previousReviewedAt": "2026-11-24T22:58:46+09:00",
         "readerSourceRevision": "a1895cfb23a6c32cbf2cb8fed00469d891e98a559290bc5f158333da9a86c5d0"
       },
-      "publicationAt": null,
+      "publicationAt": "2026-12-02T11:52:56+09:00",
       "publicationHtmlSha256": "eca3a8dd503be161f4e673c168f630589b8d3c2dc076527c3bc054b81077f0b2"
     },
     {
