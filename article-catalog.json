@@ -2843,15 +2843,15 @@
       "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/onsyu-no-kanata-ni",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・短編小説",
-      "revision": "07ca88ca6a20627cd33db7f5df3a1108cb85644d0f19c0456f4ba16eeed9209c",
+      "revision": "1ed1a9ceafd68638f72765b2980c9909b1d71a79f444216cd3b71b7736367a6f",
       "firstPublishedAt": "2026-12-03T21:38:53+09:00",
       "firstPublishedDate": "2026-12-03",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-03T21:38:53+09:00",
+      "updatedAt": "2026-12-06T10:06:08+09:00",
       "updateStatus": "published",
-      "changeNote": "菊池寛の短編を、青空文庫の本文に基づく解説と、登場人物6枚・場面4枚の挿絵で紹介。",
+      "changeNote": "菊池寛の短編を、青空文庫の本文に基づく解説と、登場人物6枚・場面5枚の挿絵で紹介。",
       "publicationAt": "2026-12-03T21:38:53+09:00",
-      "publicationHtmlSha256": "07ca88ca6a20627cd33db7f5df3a1108cb85644d0f19c0456f4ba16eeed9209c"
+      "publicationHtmlSha256": "1ed1a9ceafd68638f72765b2980c9909b1d71a79f444216cd3b71b7736367a6f"
     }
   ]
 }
