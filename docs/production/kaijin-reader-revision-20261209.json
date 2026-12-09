@@ -3,19 +3,21 @@
   "articleId": "kaijin-nijumenso",
   "dateJST": "2026-12-09",
   "startMinuteJST": "08:51",
-  "status": "revision-generator-saved; final-html-not-saved; awaiting-render-qa",
+  "status": "split-review-candidate-saved; standalone-reconstruction-static-verified; awaiting-render-qa",
   "sourceGitBlob": "d7297513b031d3064097c64dd155cfabdf103701",
   "sourceBranch": "draft/kaijin-nijumenso-20261124",
   "revisionScript": {
     "path": "scripts/kaijin-reader-revision-20261209.mjs",
-    "commit": "51e19aaa8ecef11eeeec25cbd73ccbd0ba4ad6ac",
-    "gitBlob": "fe418b857399f516e373aaab6f7c28c21c307631"
+    "commit": "490f2c8bbc8e4c29468e8fc4895fbca8a34948eb",
+    "gitBlob": "8a75d147ffbf3af6776c3d0fb9dbc10443f85e40"
   },
   "changes": [
     "結末要約の折りたたみを廃止",
     "原典の流れを7場面に整理",
     "人名等の振り仮名を追加",
-    "画像説明の共通注記を末尾へ統合"
+    "画像説明の共通注記を末尾へ統合",
+    "既存の羽柴邸図を第1場面へ配置",
+    "AI挿絵共通注記を出典の折りたたみ外の末尾へ移動"
   ],
   "staticVerification": {
     "imagesBefore": 11,
@@ -33,7 +35,15 @@
     "imageTagsUnchanged": true,
     "captionsUnchanged": true,
     "mainCommit": "f0b7dd5f775f5636d61c3ae5c8b3da2888380be8",
-    "sourceUnchanged": true
+    "sourceUnchanged": true,
+    "creditVisible": true,
+    "firstSceneIllustrated": true,
+    "fullStandaloneGitBlob": "dc213582e02ae1d65767a6d3294c960824184730",
+    "fullStandaloneBytes": 4474650,
+    "splitPreviewGitBlob": "1ccbbc43fda71294159cefda7227f0ef62d2a57d",
+    "splitPreviewBytes": 53506,
+    "roundTripByteIdentical": true,
+    "binaryGitBlobVerified": 11
   },
   "sourcesChecked": [
     "https://www.aozora.gr.jp/cards/001779/card57228.html",
@@ -42,16 +52,17 @@
   "sourceScope": "主要場面・人名読みの確認。今回の全原文逐字対校ではない。",
   "blockers": [
     "約4.5MBの改訂HTMLのcontents API更新とGit blob作成がともにh2 protocol error。HEADと元HTMLが保持されていることを確認。",
-    "保存済みProject HTMLのraw-byte materializationに権限エラー。公開raw URLにもこの環境から接続不可。"
+    "保存済みProject HTMLのraw-byte materializationに権限エラー。公開raw URLにもこの環境から接続不可。",
+    "10:23回も4.5MBの単体HTML blob作成はh2 protocol error。元のLibraryファイルもraw-byte materialization不可。分割保存で回避し、単体化の往復一致を確認した。"
   ],
   "next": [
-    "固定原稿から修正スクリプトを実行し単一HTMLを生成",
-    "PC・スマートフォン実表示、11画像と目次、オフライン確認",
-    "必要な承認後に最新mainとの掲載差分を統合。無断マージしない。"
+    "分割版から単体HTMLを実際に生成・保存",
+    "PC・スマートフォンの実表示、11画像、目次、オフライン確認",
+    "最新mainと掲載差分を統合・審査し、公開操作と公開URL表示確認"
   ],
   "roles": {
     "actualAgents": 1,
-    "work": "制作と静的検証を同一担当が順次実施。独立担当未起動。"
+    "work": "同一担当が制作・静的検査・保存を順次実施。独立担当は未起動。"
   },
   "publication": {
     "mainChanged": false,
@@ -61,6 +72,70 @@
   "poohRelatedCheck": {
     "separateBranch": "review/pooh-catalog-reconciliation-20261209",
     "commit": "12db1cba4d328f16097a74148f3abf83ada18d59",
-    "result": "42画像・各話4点・旧カタログ7点とのずれを確認。修正候補のみ保存。"
+    "result": "42画像・各話4点、旧カタログ7点のずれを確認。候補ブランチで版・説明だけ変更、公開時刻は保持。本番未変更。",
+    "candidateCommit": "350fde7e54f27b85740d0e59cf9c5317ddf82914"
+  },
+  "splitReview": {
+    "previewPath": "docs/production/kaijin-reader-preview-20261209/index.html",
+    "assemblerPath": "scripts/kaijin-assemble-review-20261209.mjs",
+    "images": [
+      {
+        "file": "images/figure-01.webp",
+        "gitBlob": "25c8fde4dc1c9cd70bd16f70e24e479b495b3428",
+        "bytes": 321340
+      },
+      {
+        "file": "images/figure-02.webp",
+        "gitBlob": "ecd1cc1cc6fe4cb185feca1a950769e201c045ec",
+        "bytes": 46750
+      },
+      {
+        "file": "images/figure-03.webp",
+        "gitBlob": "becc690e783943d4c98a8802d6327a317c232be6",
+        "bytes": 83652
+      },
+      {
+        "file": "images/figure-04.webp",
+        "gitBlob": "d920a2cfcbee721e993c58332a6dcdff7df36934",
+        "bytes": 75002
+      },
+      {
+        "file": "images/figure-05.webp",
+        "gitBlob": "a5317da9d07d065218260034f0d9ae79ce141525",
+        "bytes": 77770
+      },
+      {
+        "file": "images/figure-06.webp",
+        "gitBlob": "1515883909cdce3546c60241fd61942289a9a629",
+        "bytes": 80526
+      },
+      {
+        "file": "images/figure-07.webp",
+        "gitBlob": "762e10b35f6a210a644ea7dff2518b6029a8f5b9",
+        "bytes": 605568
+      },
+      {
+        "file": "images/figure-08.webp",
+        "gitBlob": "4cc06d40dec7a791837bd21168152f098ad27972",
+        "bytes": 499160
+      },
+      {
+        "file": "images/figure-09.webp",
+        "gitBlob": "5f9f44a72471f97c473ac2d008971b60ae321701",
+        "bytes": 371748
+      },
+      {
+        "file": "images/figure-10.webp",
+        "gitBlob": "969837c70324b034fb25c54df1397c4216996c93",
+        "bytes": 619806
+      },
+      {
+        "file": "images/figure-11.webp",
+        "gitBlob": "8cbae9d860f6666cfdd8bfbff5497a1d08426995",
+        "bytes": 534514
+      }
+    ],
+    "sourceArticleUnchanged": true,
+    "scope": "内部確認版のみ。単体HTMLの実体保存・実ブラウザー表示・公開は未完。"
   }
 }
