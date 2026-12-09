@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "articleId": "kaijin-nijumenso",
+  "dateJST": "2026-12-09",
+  "startMinuteJST": "08:51",
+  "status": "revision-generator-saved; final-html-not-saved; awaiting-render-qa",
+  "sourceGitBlob": "d7297513b031d3064097c64dd155cfabdf103701",
+  "sourceBranch": "draft/kaijin-nijumenso-20261124",
+  "revisionScript": {
+    "path": "scripts/kaijin-reader-revision-20261209.mjs",
+    "commit": "51e19aaa8ecef11eeeec25cbd73ccbd0ba4ad6ac",
+    "gitBlob": "fe418b857399f516e373aaab6f7c28c21c307631"
+  },
+  "changes": [
+    "結末要約の折りたたみを廃止",
+    "原典の流れを7場面に整理",
+    "人名等の振り仮名を追加",
+    "画像説明の共通注記を末尾へ統合"
+  ],
+  "staticVerification": {
+    "imagesBefore": 11,
+    "imagesAfter": 11,
+    "imagesPreservedInOrder": true,
+    "externalSourceLinksPreserved": true,
+    "storySections": 7,
+    "remainingDetails": 1,
+    "rubyBefore": 20,
+    "rubyAfter": 27,
+    "duplicateIds": [],
+    "missingAnchors": [],
+    "noindex": true,
+    "storyVisible": true,
+    "imageTagsUnchanged": true,
+    "captionsUnchanged": true,
+    "mainCommit": "f0b7dd5f775f5636d61c3ae5c8b3da2888380be8",
+    "sourceUnchanged": true
+  },
+  "sourcesChecked": [
+    "https://www.aozora.gr.jp/cards/001779/card57228.html",
+    "https://www.aozora.gr.jp/cards/001779/files/57228_58735.html"
+  ],
+  "sourceScope": "主要場面・人名読みの確認。今回の全原文逐字対校ではない。",
+  "blockers": [
+    "約4.5MBの改訂HTMLのcontents API更新とGit blob作成がともにh2 protocol error。HEADと元HTMLが保持されていることを確認。",
+    "保存済みProject HTMLのraw-byte materializationに権限エラー。公開raw URLにもこの環境から接続不可。"
+  ],
+  "next": [
+    "固定原稿から修正スクリプトを実行し単一HTMLを生成",
+    "PC・スマートフォン実表示、11画像と目次、オフライン確認",
+    "必要な承認後に最新mainとの掲載差分を統合。無断マージしない。"
+  ],
+  "roles": {
+    "actualAgents": 1,
+    "work": "制作と静的検証を同一担当が順次実施。独立担当未起動。"
+  },
+  "publication": {
+    "mainChanged": false,
+    "merged": false,
+    "liveRenderVerified": false
+  },
+  "poohRelatedCheck": {
+    "separateBranch": "review/pooh-catalog-reconciliation-20261209",
+    "commit": "12db1cba4d328f16097a74148f3abf83ada18d59",
+    "result": "42画像・各話4点・旧カタログ7点とのずれを確認。修正候補のみ保存。"
+  }
+}
