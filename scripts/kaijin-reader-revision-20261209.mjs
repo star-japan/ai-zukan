@@ -37,6 +37,19 @@ function transformKaijin(original){
   for(const [a,b] of swaps){requireOne(updated,a);updated=updated.replace(a,b);}
   requireOne(updated,"</style>");
   updated=updated.replace("</style>",".story-reading .story-chapter{margin:1.8rem 0;padding-top:.15rem}.story-reading .story-chapter h4{font-size:1.18em;margin:1rem 0 .65rem;line-height:1.5}.story-reading ruby{ruby-position:over}.story-reading .story-figure{margin:1rem auto}.story-reading .bodytext{line-height:1.9}</style>");
+  // 2026-12-09: move the existing house illustration to the first story scene.
+  const house = updated.match(/<figure class="inline-illustration private-post-digest">[\s\S]*?<\/figure>/)?.[0];
+  if (!house) throw Error("Missing existing Hashiba house figure");
+  updated = updated.replace(house, "");
+  const firstHeading = '<h4 id="kaijin-story-1">1．帰ってきたはずの長男</h4>';
+  requireOne(updated, firstHeading);
+  updated = updated.replace(firstHeading, firstHeading + house);
+  // Keep the consolidated AI illustration credit visible, outside the sources accordion.
+  const credit = updated.match(/<p class="subnote">掲載画像11枚は[^<]+<\/p>/)?.[0];
+  if (!credit) throw Error("Missing consolidated illustration credit");
+  updated = updated.replace(credit, "");
+  requireOne(updated, "</details></div></article>");
+  updated = updated.replace("</details></div></article>", '</details><section class="editorial" aria-label="挿絵について">'+credit+'</section></div></article>');
   const newImages=images(updated);
   const ids=Array.from(updated.matchAll(/\bid="([^"]+)"/g),m=>m[1]);
   const links=Array.from(updated.matchAll(/href="#([^"]+)"/g),m=>m[1]);
@@ -50,9 +63,13 @@ function transformKaijin(original){
     duplicateIds:ids.filter((x,i)=>ids.indexOf(x)!==i),
     missingAnchors:links.filter(x=>!ids.includes(x)),
     noindex:updated.includes('content="noindex,nofollow"'),
-    storyVisible:!updated.includes('class="poe-spoilers"')
+    storyVisible:!updated.includes('class="poe-spoilers"'),
+    creditVisible:updated.includes('<section class="editorial" aria-label="挿絵について">'),
+    firstSceneIllustrated:updated.includes(firstHeading+house),
+    imageTagsUnchanged:JSON.stringify(Array.from(original.matchAll(/<img\b[^>]*>/gi),m=>m[0]))===JSON.stringify(Array.from(updated.matchAll(/<img\b[^>]*>/gi),m=>m[0])),
+    captionsUnchanged:JSON.stringify(Array.from(original.matchAll(/<figcaption\b[^>]*>[\s\S]*?<\/figcaption>/gi),m=>m[0]))===JSON.stringify(Array.from(updated.matchAll(/<figcaption\b[^>]*>[\s\S]*?<\/figcaption>/gi),m=>m[0]))
   };
-  if(!qa.imagesPreservedInOrder||!qa.externalSourceLinksPreserved||qa.storySections!==7||qa.remainingDetails!==1||qa.duplicateIds.length||qa.missingAnchors.length||!qa.noindex||!qa.storyVisible)throw Error(JSON.stringify(qa));
+  if(!qa.imagesPreservedInOrder||!qa.externalSourceLinksPreserved||qa.storySections!==7||qa.remainingDetails!==1||qa.duplicateIds.length||qa.missingAnchors.length||!qa.noindex||!qa.storyVisible||!qa.creditVisible||!qa.firstSceneIllustrated||!qa.imageTagsUnchanged||!qa.captionsUnchanged)throw Error(JSON.stringify(qa));
   return {updated,qa};
 }
 const [input, output] = process.argv.slice(2);
