@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "articleId": "winnie-the-pooh-1926",
+  "checkedDateJST": "2026-12-09",
+  "baseMainCommit": "f0b7dd5f775f5636d61c3ae5c8b3da2888380be8",
+  "articlePath": "articles/winnie-the-pooh-1926/index.html",
+  "articleGitBlob": "56808b736e59bb7032329f5e2b51f71067eb1845",
+  "articleHtmlSha256": "87c46a967e775caa5e89aba4b676b9e2a3a42de3024320aebb27f1ad183ecad1",
+  "htmlBytes": 5453883,
+  "chapterCount": 10,
+  "sceneImagesPerChapter": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "chapterIllustrations": 40,
+  "otherIllustrations": 2,
+  "totalIllustrations": 42,
+  "sourceContentCommit": "86ba54ac6dda64eb365c259b817439c48ca60d3f",
+  "sourceContentCommitDateJST": "2026-12-06T10:43:44+09:00",
+  "catalogMismatch": {
+    "oldImageCount": 7,
+    "oldRevision": "eca3a8dd503be161f4e673c168f630589b8d3c2dc076527c3bc054b81077f0b2",
+    "oldUpdatedAt": "2026-12-02T11:52:56+09:00"
+  },
+  "proposedCatalogValues": {
+    "revision": "87c46a967e775caa5e89aba4b676b9e2a3a42de3024320aebb27f1ad183ecad1",
+    "publicationHtmlSha256": "87c46a967e775caa5e89aba4b676b9e2a3a42de3024320aebb27f1ad183ecad1",
+    "changeNote": "1926年の第一作品集全10話を、各話4場面の挿絵40点と、人物図・導入図の計42点で結末まで紹介。振り仮名と出典を掲載。"
+  },
+  "preserve": {
+    "firstPublishedAt": "2026-12-02T11:52:56+09:00",
+    "firstPublishedDate": "2026-12-02"
+  },
+  "hold": "実公開URLの反映および実配信時刻未確認。公開日時・updatedAtは推定で変更しない。今回の作業ではカタログ本体を変更しない。",
+  "status": "draft-reconciliation-only"
+}
