@@ -2862,18 +2862,23 @@
       "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/kaijin-nijumenso",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学",
-      "publicationHtmlSha256": "2c74b7fab70e95d9e4a02414b5e4fe62481250b88226e49c18ec3ea1a33a51f2",
+      "publicationHtmlSha256": "eba4c24e44aab997cbdf529a9a28cbfccce8c093f4f0d848b9630b33a95cadf0",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-09T11:19:32+09:00",
+      "updatedAt": "2026-12-09T11:37:31+09:00",
       "updateStatus": "published",
-      "changeNote": "物語を結末まで7場面で読めるように整理。挿絵11点を埋め込んだ単体HTMLで再掲載。",
-      "revision": "2c74b7fab70e95d9e4a02414b5e4fe62481250b88226e49c18ec3ea1a33a51f2",
+      "changeNote": "物語の全7場面で、本文の該当箇所に場面画や人物図を配置。",
+      "revision": "eba4c24e44aab997cbdf529a9a28cbfccce8c093f4f0d848b9630b33a95cadf0",
       "updateHistory": [
         {
           "updatedAt": "2026-11-04T23:05:48+09:00",
           "changeNote": "参照本文の全章通読と照合を反映。壮二帰宅と小林の潜入・宝石回収の順序を要約へ明記。初出対校・実ブラウザー確認は未完。"
+        },
+        {
+          "updatedAt": "2026-12-09T11:19:32+09:00",
+          "changeNote": "物語を結末まで7場面で読めるように整理。挿絵11点を埋め込んだ単体HTMLで再掲載。",
+          "revision": "2c74b7fab70e95d9e4a02414b5e4fe62481250b88226e49c18ec3ea1a33a51f2"
         }
       ]
     }
