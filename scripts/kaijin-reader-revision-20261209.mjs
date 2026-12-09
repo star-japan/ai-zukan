@@ -59,7 +59,7 @@ const [input, output] = process.argv.slice(2);
 if (!input || !output || input === output) throw Error('Provide different input/output paths');
 const bytes=fs.readFileSync(input);
 const gitBlob=crypto.createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
-if(gitBlob!=='d7297513b031d3064097c64dd155cfabdf103701') throw Error('Input fixed Git blob is not the 2026-11-24 approved source: '+gitBlob);
+if(gitBlob!=='d7297513b031d3064097c64dd155cfabdf103701') throw Error('Input fixed Git blob is not the 2026-11-24 fixed draft source: '+gitBlob);
 const {updated,qa}=transformKaijin(bytes.toString('utf8'));
 fs.writeFileSync(output,updated,{encoding:'utf8',flag:'wx'});
 console.log(JSON.stringify({...qa,sourceGitBlob:gitBlob,outputSha256:crypto.createHash('sha256').update(updated,'utf8').digest('hex')},null,2));
