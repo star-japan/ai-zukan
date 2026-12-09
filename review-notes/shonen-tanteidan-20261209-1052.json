@@ -73,8 +73,19 @@
       "mainの対象は既にpreservedArticleItemsにあり、temporarilyHiddenArticleIdsにも入っている。公開条件を満たした段階で対象だけ除外し、専用HTMLへのsavedArticleSourceを設定。既存の公開ID判定・導線処理を利用。",
       "mainの既存170行の保持を前提に候補1行だけ統合する。旧公開履歴は保持し、今回の再公開日時は未設定。",
       "記事一覧とsitemapへ対象URLのみ追加する。公開時のタイトル・noindex・公開日時・公開状態を同一版に整合させる。",
-      "公開条件: PC/スマートフォン・オフライン単体HTML表示、同版の独立確認、最新版mainとの差分検証、実公開・公開URL表示確認。"
-    ]
+      "公開条件: PC/スマートフォン・オフライン単体HTML表示、同版の独立確認、最新版mainとの差分検証、実公開・公開URL表示確認。",
+      "重要：現mainはassets/article-routes.jsのwindow.publishedArticleIdsを専用HTMLへの分岐に使用。旧PR14の5ファイル差分だけでは不十分。公開直前に対象IDだけ追加し、既存IDの順序・内容を保持する。変更候補は専用HTML・index.html・article-catalog.json・articles/index.html・sitemap.xml・assets/article-routes.jsの計6ファイル。"
+    ],
+    "routeAssetTrial": {
+      "path": "assets/article-routes.js",
+      "mainBlob": "fbe6b3293df4c0e7882f4f6f59e5ae529d2f49a4",
+      "baseCount": 163,
+      "candidateCount": 164,
+      "duplicateIds": 0,
+      "existingIdsChanged": false,
+      "candidateId": "shonen-tanteidan",
+      "status": "trial-only-not-saved-to-route-asset"
+    }
   },
   "publication": {
     "mainEdited": false,
