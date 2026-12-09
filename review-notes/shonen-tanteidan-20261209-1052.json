@@ -1,0 +1,84 @@
+{
+  "status": "review-only-not-published",
+  "startedAtJst": "2026-12-09T10:52+09:00",
+  "sourcePullRequest": 14,
+  "sourceCommit": "1f89f0c0545c5b5355a897e3a8d8d16b50a213dd",
+  "reviewCommit": "5b58cf8addd1a3c4fcb34e3cf534f175f3753fb4",
+  "reviewHtml": {
+    "path": "articles/shonen-tanteidan/index.html",
+    "gitBlobSha1": "d4c3ac631a45db91990d9d6a39b40e3e5b197c73",
+    "sha256": "9145d7eb945bde873dca38083ca6d1113b80b2da655c6b56d152bfa72b2cae11",
+    "bytes": 3007822
+  },
+  "mainBase": "f0b7dd5f775f5636d61c3ae5c8b3da2888380be8",
+  "latestCommitSearchResult": "f0b7dd5f775f5636d61c3ae5c8b3da2888380be8",
+  "changes": [
+    "物語の折りたたみを解除し結末まで常時表示",
+    "本文12段落は振り仮名を除いて一致",
+    "既存画像10点を完全保持",
+    "振り仮名26箇所から99箇所",
+    "挿絵の制作注記を出典の外の末尾に統合",
+    "目次7リンクと一覧復帰リンクを保持"
+  ],
+  "checks": {
+    "imageDataUnchanged": 10,
+    "base64AndWebpRiffLengthPass": 10,
+    "extractedImagesVisuallyInspected": 10,
+    "bodyParagraphsUnchanged": 12,
+    "rubyBefore": 26,
+    "rubyAfter": 99,
+    "missingTocTargets": 0,
+    "duplicateIds": 0,
+    "reviewNoindex": true,
+    "fullBrowserRender": "not-tested",
+    "offlineLocalRender": "blocked-network",
+    "independentAgentReview": "not-performed"
+  },
+  "integrationTrial": {
+    "baseRows": 170,
+    "candidateRows": 171,
+    "duplicateIds": 0,
+    "existingRowsChanged": 0,
+    "pendingCandidateRow": {
+      "id": "shonen-tanteidan",
+      "title": "少年探偵団",
+      "reading": "しょうねんたんていだん",
+      "author": "江戸川乱歩",
+      "url": "https://star-japan.github.io/ai-zukan/articles/shonen-tanteidan/",
+      "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/shonen-tanteidan",
+      "primaryCategory": "japanese-literature",
+      "genreLabel": "日本文学",
+      "revision": "9145d7eb945bde873dca38083ca6d1113b80b2da655c6b56d152bfa72b2cae11",
+      "firstPublishedAt": null,
+      "firstPublishedDate": null,
+      "firstPublishedPrecision": null,
+      "updatedAt": null,
+      "updateStatus": "pending-republication",
+      "changeNote": "読者向け改訂稿。結末を常時表示し、振り仮名と挿絵注記を整理。実表示・公開前確認は未完。",
+      "reviewedAt": "2026-11-24T20:59:41+09:00",
+      "historicalPublicationRecord": {
+        "firstPublishedAt": "2026-11-04T23:05:48+09:00",
+        "firstPublishedDate": "2026-11-04",
+        "firstPublishedPrecision": "second",
+        "updatedAt": "2026-11-04T23:05:48+09:00",
+        "updateStatus": "published",
+        "changeNote": "少年探偵団の確認稿と独自挿絵を追加。",
+        "source": "mainの対象articlePublication旧掲載履歴と固定確認HTML。今回の再公開日時ではない。"
+      },
+      "republicationAt": null,
+      "publicationHtmlSha256": "9145d7eb945bde873dca38083ca6d1113b80b2da655c6b56d152bfa72b2cae11"
+    },
+    "notes": [
+      "旧PR14のカタログ全体は最新mainより古いので上書き禁止。",
+      "mainの対象は既にpreservedArticleItemsにあり、temporarilyHiddenArticleIdsにも入っている。公開条件を満たした段階で対象だけ除外し、専用HTMLへのsavedArticleSourceを設定。既存の公開ID判定・導線処理を利用。",
+      "mainの既存170行の保持を前提に候補1行だけ統合する。旧公開履歴は保持し、今回の再公開日時は未設定。",
+      "記事一覧とsitemapへ対象URLのみ追加する。公開時のタイトル・noindex・公開日時・公開状態を同一版に整合させる。",
+      "公開条件: PC/スマートフォン・オフライン単体HTML表示、同版の独立確認、最新版mainとの差分検証、実公開・公開URL表示確認。"
+    ]
+  },
+  "publication": {
+    "mainEdited": false,
+    "merged": false,
+    "publicPageVerified": false
+  }
+}
