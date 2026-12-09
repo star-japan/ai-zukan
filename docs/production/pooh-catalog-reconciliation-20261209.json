@@ -39,6 +39,26 @@
     "firstPublishedAt": "2026-12-02T11:52:56+09:00",
     "firstPublishedDate": "2026-12-02"
   },
-  "hold": "実公開URLの反映および実配信時刻未確認。公開日時・updatedAtは推定で変更しない。今回の作業ではカタログ本体を変更しない。",
-  "status": "draft-reconciliation-only"
+  "hold": "候補ブランチのみ変更。公開URLとカタログの実反映・日時を確認できるまでmainへの統合を保留。",
+  "status": "catalog-candidate-saved; main-unchanged; live-render-unverified",
+  "candidate": {
+    "commit": "350fde7e54f27b85740d0e59cf9c5317ddf82914",
+    "catalogGitBlob": "2f0d2d6b637ce43f5236a6f707edb72e4020ebbc",
+    "totalCatalogRows": 170,
+    "changedArticleIds": [
+      "winnie-the-pooh-1926"
+    ],
+    "firstPublishedAtPreserved": true,
+    "updatedAtPreserved": true
+  },
+  "deploymentEvidence": {
+    "contentCommit": "86ba54ac6dda64eb365c259b817439c48ca60d3f",
+    "runId": 47594581686,
+    "conclusion": "success",
+    "workflowCompletedAtJST": "2026-12-06T10:44:50+09:00",
+    "latestMainRunId": 47959795378,
+    "latestMainRunConclusion": "success",
+    "latestMainRunCompletedAtJST": "2026-12-08T10:08:10+09:00",
+    "note": "GitHub Actionsの完了時刻。実ページ表示・実配信時刻を直接確認したものではない。"
+  }
 }
