@@ -73,7 +73,8 @@
     "separateBranch": "review/pooh-catalog-reconciliation-20261209",
     "commit": "12db1cba4d328f16097a74148f3abf83ada18d59",
     "result": "42画像・各話4点、旧カタログ7点のずれを確認。候補ブランチで版・説明だけ変更、公開時刻は保持。本番未変更。",
-    "candidateCommit": "350fde7e54f27b85740d0e59cf9c5317ddf82914"
+    "candidateCommit": "76b3a1f60a9b3875900cf43d1839d9032d51039a",
+    "auditCommit": "1f23b3a58cd2030830f6a010a6f5fe2ebab976b5"
   },
   "splitReview": {
     "previewPath": "docs/production/kaijin-reader-preview-20261209/index.html",
@@ -137,5 +138,26 @@
     ],
     "sourceArticleUnchanged": true,
     "scope": "内部確認版のみ。単体HTMLの実体保存・実ブラウザー表示・公開は未完。"
+  },
+  "followupVerification": {
+    "startMinuteJST": "10:23",
+    "previewCommit": "6932f9813f17958c61549238b981056faf7b8002",
+    "savedPreviewReadBackVerified": true,
+    "savedImageCount": 11,
+    "savedImageHashesAndSizesVerified": true,
+    "standaloneRoundTripInMemoryVerified": true,
+    "standaloneFileSaved": false,
+    "browserRenderVerified": false,
+    "actualAgents": 1,
+    "workTime": "未計測"
+  },
+  "onsyuRelatedCheck": {
+    "mainCommit": "f0b7dd5f775f5636d61c3ae5c8b3da2888380be8",
+    "imageCount": 11,
+    "missingImagePaths": 0,
+    "characterImages": 6,
+    "sceneImages": 5,
+    "catalogAndCreditCountsMatch": true,
+    "liveRenderVerified": false
   }
 }
