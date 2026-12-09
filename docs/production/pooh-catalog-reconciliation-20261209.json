@@ -33,7 +33,7 @@
   "proposedCatalogValues": {
     "revision": "87c46a967e775caa5e89aba4b676b9e2a3a42de3024320aebb27f1ad183ecad1",
     "publicationHtmlSha256": "87c46a967e775caa5e89aba4b676b9e2a3a42de3024320aebb27f1ad183ecad1",
-    "changeNote": "1926年の第一作品集全10話を、各話4場面の挿絵40点と、人物図・導入図の計42点で結末まで紹介。振り仮名と出典を掲載。"
+    "changeNote": "1926年の第一作品集全10話を、各話4場面の挿絵40点と、登場人物図・小物図の計42点で結末まで紹介。振り仮名と出典を掲載。"
   },
   "preserve": {
     "firstPublishedAt": "2026-12-02T11:52:56+09:00",
@@ -42,14 +42,15 @@
   "hold": "候補ブランチのみ変更。公開URLとカタログの実反映・日時を確認できるまでmainへの統合を保留。",
   "status": "catalog-candidate-saved; main-unchanged; live-render-unverified",
   "candidate": {
-    "commit": "350fde7e54f27b85740d0e59cf9c5317ddf82914",
-    "catalogGitBlob": "2f0d2d6b637ce43f5236a6f707edb72e4020ebbc",
+    "commit": "76b3a1f60a9b3875900cf43d1839d9032d51039a",
+    "catalogGitBlob": "8a7bd883c35efc18cfdb88e3e4ff5c6e07585610",
     "totalCatalogRows": 170,
     "changedArticleIds": [
       "winnie-the-pooh-1926"
     ],
     "firstPublishedAtPreserved": true,
-    "updatedAtPreserved": true
+    "updatedAtPreserved": true,
+    "classificationMatchesArticleCredit": true
   },
   "deploymentEvidence": {
     "contentCommit": "86ba54ac6dda64eb365c259b817439c48ca60d3f",
@@ -60,5 +61,47 @@
     "latestMainRunConclusion": "success",
     "latestMainRunCompletedAtJST": "2026-12-08T10:08:10+09:00",
     "note": "GitHub Actionsの完了時刻。実ページ表示・実配信時刻を直接確認したものではない。"
-  }
+  },
+  "chapterVerification": [
+    {
+      "n": 1,
+      "images": 4
+    },
+    {
+      "n": 2,
+      "images": 4
+    },
+    {
+      "n": 3,
+      "images": 4
+    },
+    {
+      "n": 4,
+      "images": 4
+    },
+    {
+      "n": 5,
+      "images": 4
+    },
+    {
+      "n": 6,
+      "images": 4
+    },
+    {
+      "n": 7,
+      "images": 4
+    },
+    {
+      "n": 8,
+      "images": 4
+    },
+    {
+      "n": 9,
+      "images": 4
+    },
+    {
+      "n": 10,
+      "images": 4
+    }
+  ]
 }
