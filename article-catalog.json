@@ -2852,6 +2852,30 @@
       "changeNote": "菊池寛の短編を、青空文庫の本文に基づく解説と、登場人物6枚・場面5枚の挿絵で紹介。",
       "publicationAt": "2026-12-03T21:38:53+09:00",
       "publicationHtmlSha256": "1ed1a9ceafd68638f72765b2980c9909b1d71a79f444216cd3b71b7736367a6f"
+    },
+    {
+      "id": "kaijin-nijumenso",
+      "title": "怪人二十面相",
+      "reading": "かいじんにじゅうめんそう",
+      "author": "江戸川乱歩",
+      "url": "https://star-japan.github.io/ai-zukan/articles/kaijin-nijumenso/",
+      "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/kaijin-nijumenso",
+      "primaryCategory": "japanese-literature",
+      "genreLabel": "日本文学",
+      "publicationHtmlSha256": "7b45e90ddec5d0d03504f8af9538d33642fa85fd333a88c0d46dd3dfd28c886c",
+      "firstPublishedAt": "2026-11-04T23:05:48+09:00",
+      "firstPublishedDate": "2026-11-04",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-09T11:19:32+09:00",
+      "updateStatus": "published",
+      "changeNote": "物語を結末まで7場面で読めるように整理。挿絵11点を埋め込んだ単体HTMLで再掲載。",
+      "revision": "7b45e90ddec5d0d03504f8af9538d33642fa85fd333a88c0d46dd3dfd28c886c",
+      "updateHistory": [
+        {
+          "updatedAt": "2026-11-04T23:05:48+09:00",
+          "changeNote": "参照本文の全章通読と照合を反映。壮二帰宅と小林の潜入・宝石回収の順序を要約へ明記。初出対校・実ブラウザー確認は未完。"
+        }
+      ]
     }
   ]
 }
