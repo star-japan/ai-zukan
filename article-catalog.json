@@ -2881,6 +2881,30 @@
           "revision": "2c74b7fab70e95d9e4a02414b5e4fe62481250b88226e49c18ec3ea1a33a51f2"
         }
       ]
+    },
+    {
+      "id": "shonen-tanteidan",
+      "title": "少年探偵団",
+      "reading": "しょうねんたんていだん",
+      "author": "江戸川乱歩",
+      "url": "https://star-japan.github.io/ai-zukan/articles/shonen-tanteidan/",
+      "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/shonen-tanteidan",
+      "primaryCategory": "japanese-literature",
+      "genreLabel": "日本文学",
+      "publicationHtmlSha256": "3c13a0a659d25c44eee4fa5d8fb4894531f4b872727d094206700fe0838cbfa8",
+      "firstPublishedAt": "2026-11-04T23:05:48+09:00",
+      "firstPublishedDate": "2026-11-04",
+      "firstPublishedPrecision": "second",
+      "updatedAt": "2026-12-09T13:04:04+09:00",
+      "updateStatus": "published",
+      "changeNote": "物語本文の全3章に、該当する場面の説明に続けて挿絵を配置。人物画・場面画10点入りの単体HTMLで再掲載。",
+      "revision": "3c13a0a659d25c44eee4fa5d8fb4894531f4b872727d094206700fe0838cbfa8",
+      "updateHistory": [
+        {
+          "updatedAt": "2026-11-04T23:05:48+09:00",
+          "changeNote": "少年探偵団の確認稿と独自挿絵を追加。"
+        }
+      ]
     }
   ]
 }
