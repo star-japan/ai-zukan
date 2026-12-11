@@ -107,6 +107,11 @@ jobs:
                   if sha(read(url)) != sha(local.read_bytes()):
                       raise ValueError('Public image differs from the approved version')
                   linked += 1
+              if file == SEED[0] and b'id="article-content-update"' in data:
+                  for index in ('index.html', 'article-catalog.json'):
+                      local = (ROOT / index).read_bytes()
+                      if sha(read(BASE + index)) != sha(local):
+                          raise ValueError(f'Public publication dates differ in {index}')
               return f'PASS: HTML identical; embedded {embedded}; same-site image files {linked}; external image links not fetched {external}'
           def targets():
               before = os.environ.get('BEFORE', '')
