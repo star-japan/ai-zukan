@@ -2508,13 +2508,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/kakekomi-uttae",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学",
-      "revision": "3e71e853fca3ad910209097614dc3c060449c4048d0aba6e78c9ad1d81a79ac0",
+      "revision": "c5b0d44fe3406a9414555e8839f72d42ee78f7a56aebc4a8c3e3ea79315c3fd0",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-11-04T23:05:48+09:00",
+      "updatedAt": "2026-12-11T14:26:32+09:00",
       "updateStatus": "published",
-      "changeNote": "本文・AI生成の創作図3枚・初期状態で閉じた結末欄・作者相互リンクを追加。実ブラウザーでの表示・操作確認は未完了。"
+      "changeNote": "物語を結末まで折りたたまずに表示。",
+      "publicationHtmlSha256": "c5b0d44fe3406a9414555e8839f72d42ee78f7a56aebc4a8c3e3ea79315c3fd0"
     },
     {
       "id": "nametokoyama-no-kuma",
@@ -2524,13 +2525,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/nametokoyama-no-kuma",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・童話",
-      "revision": "e1f15e9b588294e5d4aa8293f29678d01de8ed03126c5e21ce2b43c4926d0d96",
+      "revision": "f9128c3574a47b7b4b1cf726244baa3a4f9c0f1eee8ea45542fd7309c810562b",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-11-04T23:05:48+09:00",
+      "updatedAt": "2026-12-11T14:26:32+09:00",
       "updateStatus": "published",
-      "changeNote": "本文・AI生成の想像図3枚・結末開閉・作者相互リンクを追加。実ブラウザーでの実画面検証は未完了。"
+      "changeNote": "物語を結末まで折りたたまずに表示。",
+      "publicationHtmlSha256": "f9128c3574a47b7b4b1cf726244baa3a4f9c0f1eee8ea45542fd7309c810562b"
     },
     {
       "id": "cement-taru-no-naka-no-tegami",
@@ -2540,13 +2542,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/cement-taru-no-naka-no-tegami",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・短編小説",
-      "revision": "b5a45e899b02fb95e321d9ccbcee9084e8c1c213c0f23138007dbedd673b8828",
+      "revision": "c3cc94a6aabc1e9060e58b3d7277f3d715d824d24fd9c7b7736291095a93a3c2",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-11-04T23:05:48+09:00",
+      "updatedAt": "2026-12-11T14:26:32+09:00",
       "updateStatus": "published",
-      "changeNote": "既存本文・3図・出典補足を保持し、出典で確定した題名・作者・難語の上ルビを追加。紙面対校・個別利用条件・実画面は未確認。"
+      "changeNote": "物語を結末まで折りたたまずに表示。",
+      "publicationHtmlSha256": "c3cc94a6aabc1e9060e58b3d7277f3d715d824d24fd9c7b7736291095a93a3c2"
     },
     {
       "id": "saigo-no-ikku",
@@ -2738,20 +2741,21 @@
       "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/chichi-kaeru",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・戯曲",
-      "revision": "781e8d191875d0c83e527229dfabc9d72bc24406b7e413a115b22ed99897b7e1",
+      "revision": "6a1e016a18d2c979dc162513e41a1ad13dc348dd51bf45c0dde6c31728093937",
       "firstPublishedAt": "2026-12-01T18:10:48+09:00",
       "firstPublishedDate": "2026-12-01",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-01T18:10:48+09:00",
+      "updatedAt": "2026-12-11T14:26:32+09:00",
       "updateStatus": "published",
-      "changeNote": "菊池寛の戯曲を、原典に基づくあらすじと人物紹介、独自の挿絵5点で紹介。",
+      "changeNote": "人物紹介を先にし、読み仮名を補い、物語を結末まで常時表示。",
       "reviewedAt": "2026-11-25T06:06:23+09:00",
       "historicalDraftRecord": {
         "fixedVersion": "illustrated-fixed",
         "fixedSha256": "5c73fa124f1535431b2b7bb8681c0f4e3f959f339f3c3b05d55fa4ead09bb3ab",
         "source": "本回作成した固定図付き文学下書きの同版引継ぎ。公開履歴・公開日時を新たに推定しない。"
       },
-      "publicationAt": "2026-12-01T18:10:48+09:00"
+      "publicationAt": "2026-12-01T18:10:48+09:00",
+      "publicationHtmlSha256": "6a1e016a18d2c979dc162513e41a1ad13dc348dd51bf45c0dde6c31728093937"
     },
     {
       "id": "bremen-town-musicians",
