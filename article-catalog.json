@@ -2460,13 +2460,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/sanshiro",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・小説",
-      "revision": "f79be7ffad1bb3e54aa5f977a57b32ad767c0280c81318e61cc565be71b35165",
+      "revision": "65318c4daee91e1255a6deb3a5970bd69cc1c5a6437c7d299ead139dfb82ab7d",
       "firstPublishedAt": "2026-11-03T14:14:26+09:00",
       "firstPublishedDate": "2026-11-03",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-11-03T14:14:26+09:00",
+      "updatedAt": "2026-12-11T18:18:35+09:00",
       "updateStatus": "published",
-      "changeNote": "原典全文を確認した独自解説、人物紹介9項目と本文6場面を追加。"
+      "changeNote": "物語を8場面に整理し、挿絵4点、返済額の目安と結末の描写を追加。",
+      "publicationHtmlSha256": "65318c4daee91e1255a6deb3a5970bd69cc1c5a6437c7d299ead139dfb82ab7d"
     },
     {
       "id": "kawabata-yasunari",
