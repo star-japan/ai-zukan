@@ -2508,14 +2508,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/kakekomi-uttae",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学",
-      "revision": "c5b0d44fe3406a9414555e8839f72d42ee78f7a56aebc4a8c3e3ea79315c3fd0",
+      "revision": "82b0dda68f7827a0abf88a316ed61bbbdf1236cd212dee80a9c66a2ca10e3d03",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-11T14:26:32+09:00",
+      "updatedAt": "2026-12-11T15:40:30+09:00",
       "updateStatus": "published",
-      "changeNote": "物語を結末まで折りたたまずに表示。",
-      "publicationHtmlSha256": "c5b0d44fe3406a9414555e8839f72d42ee78f7a56aebc4a8c3e3ea79315c3fd0"
+      "changeNote": "冒頭と夕食の場面を整理し、難しい漢字にふりがなを追加。",
+      "publicationHtmlSha256": "82b0dda68f7827a0abf88a316ed61bbbdf1236cd212dee80a9c66a2ca10e3d03"
     },
     {
       "id": "nametokoyama-no-kuma",
