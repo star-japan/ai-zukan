@@ -2891,14 +2891,14 @@
       "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/shonen-tanteidan",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学",
-      "publicationHtmlSha256": "3c13a0a659d25c44eee4fa5d8fb4894531f4b872727d094206700fe0838cbfa8",
+      "publicationHtmlSha256": "d67bda3f4900044516c100cd0adf7b9bbf5bceda8d46e1da27338db3cd96f426",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-09T13:04:04+09:00",
+      "updatedAt": "2026-12-11T08:05:54+09:00",
       "updateStatus": "published",
-      "changeNote": "物語本文の全3章に、該当する場面の説明に続けて挿絵を配置。人物画・場面画10点入りの単体HTMLで再掲載。",
-      "revision": "3c13a0a659d25c44eee4fa5d8fb4894531f4b872727d094206700fe0838cbfa8",
+      "changeNote": "原典で裏付けられない地図場面を削除し、短いあらすじの冒頭へ挿絵を移動。全24章から主要事件を選んだ要約方針を明記し、人物画・場面図9点の注記を同期。",
+      "revision": "d67bda3f4900044516c100cd0adf7b9bbf5bceda8d46e1da27338db3cd96f426",
       "updateHistory": [
         {
           "updatedAt": "2026-11-04T23:05:48+09:00",
