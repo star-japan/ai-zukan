@@ -6,6 +6,10 @@ on:
       - 'articles/**/index.html'
       - 'assets/**'
       - '.github/workflows/verify-public-pages.yml'
+  workflow_run:
+    workflows: ['pages build and deployment']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -17,17 +21,19 @@ concurrency:
 
 jobs:
   public-verification:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           fetch-depth: 0
           persist-credentials: false
       - name: Verify the public site matches this release
         env:
           BEFORE: ${{ github.event.before }}
-          AFTER: ${{ github.sha }}
+          AFTER: ${{ github.event.workflow_run.head_sha || github.sha }}
         shell: bash
         run: |
           python3 - <<'PY'
@@ -102,6 +108,10 @@ jobs:
           def targets():
               before = os.environ.get('BEFORE', '')
               after = os.environ.get('AFTER', '')
+              if not before and re.fullmatch(r'[0-9a-f]{40}', after):
+                  parent = subprocess.run(['git','rev-parse','HEAD^'], capture_output=True, text=True)
+                  if parent.returncode == 0:
+                      before = parent.stdout.strip()
               if (re.fullmatch(r'[0-9a-f]{40}', before) and int(before, 16)
                       and re.fullmatch(r'[0-9a-f]{40}', after)):
                   change = subprocess.run(['git','diff','--name-only','--diff-filter=AMR','-z',before,after],
@@ -118,7 +128,7 @@ jobs:
                                          for src in parser.sources):
                                       pages.append(p.as_posix())
                       if pages:
-                          return list(dict.fromkeys(pages))
+                          return list(dict.fromkeys(pages + SEED))
               return SEED
           def run():
               expected = {file: Path(file).read_bytes() for file in targets()}
