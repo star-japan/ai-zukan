@@ -40,7 +40,7 @@ jobs:
         shell: bash
         run: |
           python3 - <<'PY'
-          import base64, hashlib, os, re, subprocess, time
+          import base64, hashlib, json, os, re, subprocess, time
           from html.parser import HTMLParser
           from pathlib import Path
           from urllib.error import HTTPError, URLError
@@ -49,7 +49,7 @@ jobs:
 
           BASE = 'https://star-japan.github.io/ai-zukan/'
           ROOT = Path.cwd().resolve()
-          SEED = ['articles/winnie-the-pooh-1926/index.html', 'articles/bremen-town-musicians/index.html']
+          SEED = ['articles/winnie-the-pooh-1926/index.html', 'articles/bremen-town-musicians/index.html', 'articles/rapunzel/index.html']
           ARTICLE = re.compile(r'articles/[a-zA-Z0-9_-]+/index\.html\Z')
           def trusted(url):
               u = urlsplit(url)
@@ -107,11 +107,23 @@ jobs:
                   if sha(read(url)) != sha(local.read_bytes()):
                       raise ValueError('Public image differs from the approved version')
                   linked += 1
-              if file in SEED and b'id="article-content-update"' in data:
+              if b'id="article-content-update"' in data:
+                  meta = re.search(rb'id="article-content-update"[^>]*>[^<]*<time datetime="([^"]+)"', data)
+                  if not meta:
+                      raise ValueError('Article publication time is missing')
+                  expected_date = meta.group(1).decode('ascii')
+                  slug = file.split('/')[1]
                   for index in ('index.html', 'article-catalog.json'):
                       local = (ROOT / index).read_bytes()
                       if sha(read(BASE + index)) != sha(local):
                           raise ValueError(f'Public publication dates differ in {index}')
+                      if index == 'index.html':
+                          card_data = re.search(rb'(?m)^const articlePublication=(.*);[ \t]*$', local)
+                          entry = json.loads(card_data.group(1)).get(slug, {}) if card_data else {}
+                      else:
+                          entry = next((row for row in json.loads(local)['articles'] if row.get('id') == slug), {})
+                      if entry.get('updatedAt') != expected_date:
+                          raise ValueError(f'Article date and published metadata differ in {index}')
               return f'PASS: HTML identical; embedded {embedded}; same-site image files {linked}; external image links not fetched {external}'
           def targets():
               before = os.environ.get('BEFORE', '')
