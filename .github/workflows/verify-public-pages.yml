@@ -1,0 +1,159 @@
+name: Verify public encyclopedia pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'articles/**/index.html'
+      - 'assets/**'
+      - '.github/workflows/verify-public-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: encyclopedia-public-verification
+  cancel-in-progress: true
+
+jobs:
+  public-verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the public site matches this release
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, os, re, subprocess, time
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import unquote, urljoin, urlsplit
+          from urllib.request import build_opener, HTTPRedirectHandler, Request
+
+          BASE = 'https://star-japan.github.io/ai-zukan/'
+          ROOT = Path.cwd().resolve()
+          SEED = ['articles/winnie-the-pooh-1926/index.html', 'articles/bremen-town-musicians/index.html']
+          ARTICLE = re.compile(r'articles/[a-zA-Z0-9_-]+/index\.html\Z')
+          def trusted(url):
+              u = urlsplit(url)
+              return u.scheme == 'https' and u.netloc == 'star-japan.github.io' and u.path.startswith('/ai-zukan/')
+          class SiteRedirects(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  if not trusted(newurl):
+                      raise ValueError('Redirect outside the official site')
+                  return super().redirect_request(req, fp, code, msg, headers, newurl)
+          opener = build_opener(SiteRedirects())
+          def read(url, maximum=30_000_000):
+              if not trusted(url):
+                  raise ValueError('URL outside the official site')
+              with opener.open(Request(url, headers={'Cache-Control':'no-cache', 'User-Agent':'ai-zukan-public-verification/1.0'}), timeout=12) as res:
+                  payload = res.read(maximum + 1)
+                  if len(payload) > maximum:
+                      raise ValueError('Response exceeds safety limit')
+                  return payload
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+          class Pictures(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.sources = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'img':
+                      source = dict(attrs).get('src')
+                      if source:
+                          self.sources.append(source)
+          def check(file, data):
+              page = BASE + file.removesuffix('index.html')
+              delivered = read(page)
+              if sha(delivered) != sha(data):
+                  raise ValueError('Public HTML differs from the approved version')
+              parser = Pictures()
+              parser.feed(data.decode('utf-8'))
+              embedded = linked = external = 0
+              for src in dict.fromkeys(parser.sources):
+                  if src.startswith('data:'):
+                      header, comma, body = src.partition(',')
+                      if not comma or not header.startswith('data:image/') or not body:
+                          raise ValueError('Invalid embedded image')
+                      if header.endswith(';base64') and not base64.b64decode(body, validate=True):
+                          raise ValueError('Empty embedded image')
+                      embedded += 1
+                      continue
+                  url = urljoin(page, src)
+                  if not trusted(url):
+                      external += 1
+                      continue
+                  relative = unquote(urlsplit(url).path.removeprefix('/ai-zukan/'))
+                  local = (ROOT / relative).resolve()
+                  if not local.is_relative_to(ROOT) or not local.is_file():
+                      raise ValueError('Same-site image missing from release source')
+                  if sha(read(url)) != sha(local.read_bytes()):
+                      raise ValueError('Public image differs from the approved version')
+                  linked += 1
+              return f'PASS: HTML identical; embedded {embedded}; same-site image files {linked}; external image links not fetched {external}'
+          def targets():
+              before = os.environ.get('BEFORE', '')
+              after = os.environ.get('AFTER', '')
+              if (re.fullmatch(r'[0-9a-f]{40}', before) and int(before, 16)
+                      and re.fullmatch(r'[0-9a-f]{40}', after)):
+                  change = subprocess.run(['git','diff','--name-only','--diff-filter=AMR','-z',before,after],
+                                          capture_output=True, check=False)
+                  if change.returncode == 0:
+                      entries = change.stdout.decode('utf-8').split('\0')
+                      pages = [name for name in entries if ARTICLE.fullmatch(name)]
+                      if any(name.startswith('assets/') for name in entries):
+                          for p in sorted(Path('articles').glob('*/index.html')):
+                              if ARTICLE.fullmatch(p.as_posix()):
+                                  parser = Pictures()
+                                  parser.feed(p.read_text(encoding='utf-8'))
+                                  if any(not src.startswith('data:') and trusted(urljoin(BASE+p.as_posix(),src))
+                                         for src in parser.sources):
+                                      pages.append(p.as_posix())
+                      if pages:
+                          return list(dict.fromkeys(pages))
+              return SEED
+          def run():
+              expected = {file: Path(file).read_bytes() for file in targets()}
+              status = {}
+              deadline = time.monotonic() + 240
+              for attempt in range(1, 10):
+                  pending = False
+                  for file, data in expected.items():
+                      if file in status and status[file][0] is not None:
+                          continue
+                      try:
+                          status[file] = (True, check(file, data))
+                      except HTTPError as err:
+                          if err.code in (401,403,429):
+                              status[file] = (False,f'HTTP {err.code}: access refused or rate-limited; no retry')
+                          elif err.code in (404,408,502,503,504):
+                              pending = True
+                              status[file] = (None, f'HTTP {err.code}: public response not ready')
+                          else:
+                              status[file] = (False, f'HTTP {err.code}: HTTP error')
+                      except (URLError, TimeoutError, ValueError) as err:
+                          pending = True
+                          status[file] = (None, str(err).splitlines()[0][:180])
+                  if not pending or attempt == 9 or time.monotonic() >= deadline:
+                      break
+                  time.sleep(20)
+              report = ['## Encyclopedia public verification', '', f'Release candidate: {os.environ["AFTER"]}', '']
+              for file, (ok, info) in status.items():
+                  report.append(f'- {file}: {info}' if ok else f'- {file}: NOT VERIFIED ({info})')
+              summary = '\n'.join(report) + '\n'
+              print(summary, end='')
+              with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+                  f.write(summary)
+              return 0 if all(ok is True for ok, _ in status.values()) else 1
+
+          if __name__ == '__main__':
+              raise SystemExit(run())
+          PY
