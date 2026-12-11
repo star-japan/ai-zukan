@@ -107,7 +107,7 @@ jobs:
                   if sha(read(url)) != sha(local.read_bytes()):
                       raise ValueError('Public image differs from the approved version')
                   linked += 1
-              if file == SEED[0] and b'id="article-content-update"' in data:
+              if file in SEED and b'id="article-content-update"' in data:
                   for index in ('index.html', 'article-catalog.json'):
                       local = (ROOT / index).read_bytes()
                       if sha(read(BASE + index)) != sha(local):
