@@ -2525,14 +2525,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/nametokoyama-no-kuma",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・童話",
-      "revision": "f9128c3574a47b7b4b1cf726244baa3a4f9c0f1eee8ea45542fd7309c810562b",
+      "revision": "e2aa84b45dd6cf72195808d2906fe10b5819e3581c5bf999de772bd2269700a3",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-11T14:26:32+09:00",
+      "updatedAt": "2026-12-11T16:40:13+09:00",
       "updateStatus": "published",
-      "changeNote": "物語を結末まで折りたたまずに表示。",
-      "publicationHtmlSha256": "f9128c3574a47b7b4b1cf726244baa3a4f9c0f1eee8ea45542fd7309c810562b"
+      "changeNote": "人物ごとの挿絵を追加し、熊の声と月夜の結末を7章の物語に整理。",
+      "publicationHtmlSha256": "e2aa84b45dd6cf72195808d2906fe10b5819e3581c5bf999de772bd2269700a3"
     },
     {
       "id": "cement-taru-no-naka-no-tegami",
