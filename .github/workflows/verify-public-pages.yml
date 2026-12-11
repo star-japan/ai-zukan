@@ -149,7 +149,7 @@ jobs:
               else:
                   raise ValueError('The removed article is still publicly served')
               slug = file.split('/')[1].encode()
-              for index in ('index.html','article-catalog.json','sitemap.xml'):
+              for index in ('index.html','article-catalog.json','sitemap.xml','articles/index.html','assets/article-routes.js'):
                   if slug in read(BASE + index):
                       raise ValueError(f'Old article still linked from {index}')
               return 'PASS: removed URL returns 404/410 and no entry remains in index, catalog or sitemap'
