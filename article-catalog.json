@@ -2720,18 +2720,19 @@
       "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/peter-rabbit",
       "primaryCategory": "world-fantasy",
       "genreLabel": "海外文学・童話",
-      "revision": "9d6185e26aa9daf16570c0b7d6f16adcb6f02b07dd81a8185fd904c7f20e26b3",
+      "revision": "8a9a83545b76e0a493bee7fd7f9a11ebd1e53fc039196b8b49699d8243261714",
       "firstPublishedAt": "2026-12-01T15:52:40+09:00",
       "firstPublishedDate": "2026-12-01",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-01T15:52:40+09:00",
+      "updatedAt": "2026-12-11T19:13:32+09:00",
       "updateStatus": "published",
-      "changeNote": "本文・既存挿絵8点を保持し既公開記事の掲載体裁に合わせた初公開版。",
-      "reviewedAt": "2026-12-01T15:49:01+09:00",
+      "changeNote": "人物ごとの挿絵を追加し、物語を5場面に整理。スグリの説明を加え、ピーターが無事に家へ戻る場面で締める改稿。",
+      "reviewedAt": "2026-12-11T19:12:52+09:00",
       "historicalDraftRecord": {
         "source": "既存管理7の下書き履歴と原画保全の留保は既往記録に保持。公開履歴を新設しない。"
       },
-      "publicationAt": "2026-12-01T15:52:40+09:00"
+      "publicationAt": "2026-12-01T15:52:40+09:00",
+      "publicationHtmlSha256": "8a9a83545b76e0a493bee7fd7f9a11ebd1e53fc039196b8b49699d8243261714"
     },
     {
       "id": "chichi-kaeru",
