@@ -2692,9 +2692,9 @@
       "firstPublishedAt": "2026-11-05T00:29:26+09:00",
       "firstPublishedDate": "2026-11-05",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-11T19:49:25+09:00",
+      "updatedAt": "2026-12-13T00:16:08+09:00",
       "updateStatus": "published",
-      "changeNote": "白象の笑顔から疲れへの変化が伝わる挿絵を追加。登場人物と物語を読みやすく改稿。",
+      "changeNote": "場面3・4で、挿絵下の説明と重複する見出しを削除。",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・童話",
       "updateHistory": [
@@ -2703,7 +2703,7 @@
           "changeNote": "既存原稿とAI生成の創作挿絵3枚を統合して初公開。結末欄・出典・原版未対校の留保を保持。"
         }
       ],
-      "publicationHtmlSha256": "528adedd181e615d25daffb8b6e48499f688a4d25f24a25b98b64cbbd0478a9b"
+      "publicationHtmlSha256": "bd7b74b66a61537fb1d8c47a2d5cac582555d35454c163a9edc7edfb171505fa"
     },
     {
       "id": "peter-rabbit",
