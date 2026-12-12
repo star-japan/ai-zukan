@@ -2547,9 +2547,9 @@
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-11T14:26:32+09:00",
+      "updatedAt": "2026-12-13T00:19:32+09:00",
       "updateStatus": "published",
-      "changeNote": "物語を結末まで折りたたまずに表示。",
+      "changeNote": "冒頭と人物ごとに挿絵を配置し、重複した説明を整理。作品の要点は本文に統合。",
       "publicationHtmlSha256": "c3cc94a6aabc1e9060e58b3d7277f3d715d824d24fd9c7b7736291095a93a3c2"
     },
     {
