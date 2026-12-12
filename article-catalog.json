@@ -66,9 +66,9 @@
       "firstPublishedAt": null,
       "firstPublishedDate": "2026-11-01",
       "firstPublishedPrecision": "date",
-      "updatedAt": "2026-12-12T15:03:12+09:00",
+      "updatedAt": "2026-12-13T00:05:34+09:00",
       "updateStatus": "published",
-      "changeNote": "物語を起承転結で整理し、糸を見つけてから切れるまでを含め本文に挿絵5枚を配置。",
+      "changeNote": "物語の章見出しから構成ラベルを外し、本文と挿絵5枚を維持。",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学"
     },
