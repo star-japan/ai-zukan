@@ -2329,13 +2329,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/shayo",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・長編小説",
-      "revision": "38743f0205d1c3289248fa34fa7789cdbc925bf3975127b158e38a3bc56ab5d5",
+      "revision": "a98b41759e494774974062446f0f78815502058db2f759595b3bff7e12a59d66",
       "firstPublishedAt": "2026-11-03T12:01:38+09:00",
       "firstPublishedDate": "2026-11-03",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-11-03T12:01:38+09:00",
+      "updatedAt": "2026-12-14T23:56:50+09:00",
       "updateStatus": "published",
-      "changeNote": "原典全八章を確認した独自解説、主要人物5人と本文5場面を追加。"
+      "changeNote": "本文を8場面に分け、場面の変わり目に挿絵を追加。",
+      "publicationHtmlSha256": "a98b41759e494774974062446f0f78815502058db2f759595b3bff7e12a59d66"
     },
     {
       "id": "kaze-no-matasaburo",
@@ -2364,13 +2365,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/kanikosen",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・小説",
-      "revision": "531577efceba1e79489b406dbd68a11dd04014b6796670e77b90b4685314c51f",
+      "revision": "642f56bba16870fac46751b5211f89679716a51a2edebfacf953f003bd3cbf44",
       "firstPublishedAt": "2026-11-03T12:24:39+09:00",
       "firstPublishedDate": "2026-11-03",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-11-03T12:24:39+09:00",
+      "updatedAt": "2026-12-14T23:56:50+09:00",
       "updateStatus": "published",
-      "changeNote": "原典全文を確認した独自解説、人物紹介5項目と本文5場面を追加。"
+      "changeNote": "物語を6場面に分け、各場面に挿絵を配置。",
+      "publicationHtmlSha256": "642f56bba16870fac46751b5211f89679716a51a2edebfacf953f003bd3cbf44"
     },
     {
       "id": "kobayashi-takiji",
@@ -2396,13 +2398,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/ningen-isu",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・短編小説",
-      "revision": "94b3e3efb72d36f23eb0368b5079023919bdfb30a9f5ddff05b39c96038bfd05",
+      "revision": "d30f2ebd4c9503f6edb4fde2a0a5b334bb1f9753e059fcc2584407fe21b99c54",
       "firstPublishedAt": "2026-11-03T12:30:02+09:00",
       "firstPublishedDate": "2026-11-03",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-11-03T12:30:02+09:00",
+      "updatedAt": "2026-12-14T23:56:50+09:00",
       "updateStatus": "published",
-      "changeNote": "原典全文を確認した独自解説、人物紹介3項目と本文4場面を追加。"
+      "changeNote": "物語を4場面に分けて挿絵を追加し、結末の説明を本文へ統合。",
+      "publicationHtmlSha256": "d30f2ebd4c9503f6edb4fde2a0a5b334bb1f9753e059fcc2584407fe21b99c54"
     },
     {
       "id": "jigokuhen",
@@ -2543,14 +2546,14 @@
       "url": "https://star-japan.github.io/ai-zukan/#/article/cement-taru-no-naka-no-tegami",
       "primaryCategory": "japanese-literature",
       "genreLabel": "日本文学・短編小説",
-      "revision": "c3cc94a6aabc1e9060e58b3d7277f3d715d824d24fd9c7b7736291095a93a3c2",
+      "revision": "dfd9a5d21ff45d34e2ede34b988ab75e893b3369ff4fe133cde3b78894060c89",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-13T00:19:32+09:00",
+      "updatedAt": "2026-12-14T23:56:50+09:00",
       "updateStatus": "published",
-      "changeNote": "冒頭と人物ごとに挿絵を配置し、重複した説明を整理。作品の要点は本文に統合。",
-      "publicationHtmlSha256": "c3cc94a6aabc1e9060e58b3d7277f3d715d824d24fd9c7b7736291095a93a3c2"
+      "changeNote": "表紙と登場人物欄を整理し、手紙を書く場面と読む場面の挿絵を追加。",
+      "publicationHtmlSha256": "dfd9a5d21ff45d34e2ede34b988ab75e893b3369ff4fe133cde3b78894060c89"
     },
     {
       "id": "saigo-no-ikku",
