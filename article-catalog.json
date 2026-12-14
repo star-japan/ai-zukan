@@ -2851,21 +2851,21 @@
       "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/three-musketeers",
       "primaryCategory": "world-literature",
       "genreLabel": "海外文学",
-      "publicationHtmlSha256": "1fe9ae18d7882a4a96bd7046a4fd72279a92e5bb27f03ebde0307d0f61dd68b5",
+      "publicationHtmlSha256": "525837c6d67dd09b190f362bf10aced96de77f7e37d149833dfd43e042eeded7",
       "firstPublishedAt": "2026-11-04T23:05:48+09:00",
       "firstPublishedDate": "2026-11-04",
       "firstPublishedPrecision": "second",
-      "updatedAt": "2026-12-14T23:03:01+09:00",
+      "updatedAt": "2026-12-14T23:10:23+09:00",
       "updateStatus": "published",
       "changeNote": "登場人物を冒頭に移し、振り仮名・章番号・挿絵の注記を読みやすく整理して再掲載。",
-      "revision": "1fe9ae18d7882a4a96bd7046a4fd72279a92e5bb27f03ebde0307d0f61dd68b5",
+      "revision": "525837c6d67dd09b190f362bf10aced96de77f7e37d149833dfd43e042eeded7",
       "updateHistory": [
         {
           "updatedAt": "2026-12-11T14:26:32+09:00",
           "changeNote": "物語を結末まで折りたたまずに表示。"
         }
       ],
-      "republicationAt": "2026-12-14T23:03:01+09:00"
+      "republicationAt": "2026-12-14T23:10:23+09:00"
     }
   ]
 }
