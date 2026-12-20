@@ -474,6 +474,25 @@
       "genreLabel": "日本文学"
     },
     {
+      "id": "chiisaki-mono-e",
+      "title": "小さき者へ",
+      "reading": "ちいさきものへ",
+      "author": "有島武郎",
+      "url": "https://star-japan.github.io/ai-zukan/articles/chiisaki-mono-e/",
+      "spaUrl": "https://star-japan.github.io/ai-zukan/#/article/chiisaki-mono-e",
+      "primaryCategory": "japanese-literature",
+      "genreLabel": "日本文学・短編小説",
+      "revision": "8325c5a911fd08cdc2ce940bcf1c4136e2a8e487152ffcd14b222f6a30c4677e",
+      "firstPublishedAt": null,
+      "firstPublishedDate": "2026-12-20",
+      "firstPublishedPrecision": "day",
+      "updatedAt": null,
+      "updateStatus": "published",
+      "changeNote": "有島武郎の短編を原作に基づく解説と挿絵で紹介。",
+      "publicationAt": null,
+      "publicationHtmlSha256": "8325c5a911fd08cdc2ce940bcf1c4136e2a8e487152ffcd14b222f6a30c4677e"
+    },
+    {
       "id": "sanshodayu",
       "title": "山椒大夫",
       "reading": "さんしょうだゆう",
